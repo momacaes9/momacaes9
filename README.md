@@ -6,8 +6,6 @@
   </a>
 </p>
 
-# Monica Macaes
-
 I study Economics and Data Science at UNC–Chapel Hill.<br>
 I build data pipelines with Python, SQL, and Supabase.<br>
 I use data to study markets and explain what drives them.
