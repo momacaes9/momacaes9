@@ -1,3 +1,11 @@
+<img src="assets/banner.png" width="100%">
+
+<p align="center">
+  <a href="https://momacaes9.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=4B9CD3&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Monica+%F0%9F%91%8B;Economics+%2B+Data+Science+%40+UNC;Python+%C2%B7+AI+%C2%B7+Data+Analytics" alt="Hi, I'm Monica" />
+  </a>
+</p>
+
 # Monica Macaes
 
 I study Economics and Data Science at UNC–Chapel Hill.<br>
@@ -5,6 +13,10 @@ I build data pipelines with Python, SQL, and Supabase.<br>
 I use data to study markets and explain what drives them.
 
 [Portfolio](https://monicamacaes.netlify.app) · [LinkedIn](https://www.linkedin.com/in/monicamacaes)
+
+<p align="center">
+  <img src="assets/chat.svg" width="100%" alt="Animated introduction from Monica">
+</p>
 
 ## Featured projects
 
